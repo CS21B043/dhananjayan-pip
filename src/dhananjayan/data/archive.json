@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 2,
+  "profile": {
+    "id": "dhananjayan-sudhakar",
+    "name": "Dhananjayan Sudhakar",
+    "headline": "Senior SDE @ Zscaler",
+    "summary": "Software engineer at Zscaler working on browser, endpoint and AI security: the Zero Trust Browser and Endpoint AI Security.",
+    "location": "Chennai, India",
+    "education": {
+      "institution": "Indian Institute of Technology Tirupati",
+      "degree": "B.Tech in Computer Science and Engineering",
+      "period": "2021–2025"
+    },
+    "links": {
+      "website": "https://dhananjayan.com",
+      "work": "https://dhananjayan.com/work",
+      "email": "mailto:dev@dhananjayan.com",
+      "linkedin": "https://www.linkedin.com/in/dhananjayan-sudhakar",
+      "githubPrimary": "https://github.com/CS21B043",
+      "githubSecondary": "https://github.com/SDhananjayan",
+      "pypi": "https://pypi.org/project/dhananjayan/",
+      "npm": "https://www.npmjs.com/package/dhananjayan",
+      "maps": "https://www.google.com/maps/contrib/115684215834297128968/"
+    }
+  },
+  "experience": [
+    {
+      "id": "zscaler",
+      "organization": "Zscaler",
+      "role": "Senior SDE",
+      "place": "Mohali",
+      "start": "2026-02",
+      "end": null,
+      "summary": "SquareX was acquired by Zscaler, and our browser became the Zero Trust Browser: a Chromium-based enterprise browser. Rust, Go and Python on AWS and GCP.",
+      "highlights": [
+        "Ran the enterprise browser team for two weeks while my manager was away and went after the weak links: 78 story points, against 35 the sprint before and 13 the sprint after.",
+        "Lost an architecture argument about our updater, built it my director's way, and kept the alternative one switch away.",
+        "Moved to Endpoint AI Security: securing the AI apps, agents and coding tools running on every device.",
+        "Promoted to Senior SDE in October 2026."
+      ]
+    },
+    {
+      "id": "squarex",
+      "organization": "SquareX",
+      "role": "Software Engineer",
+      "place": "Mohali",
+      "start": "2025-01",
+      "end": "2026-02",
+      "summary": "One of a dozen engineers. Backend first, plus the browser, our Omaha-based updater and a run of quick exploratory builds. Python, Go and Rust on GCP and AWS.",
+      "highlights": []
+    },
+    {
+      "id": "cewit",
+      "organization": "CEWiT, IIT Madras Research Park",
+      "role": "C++ Developer Intern, 5G Core team",
+      "place": "Chennai",
+      "start": "2024-05",
+      "end": "2024-07",
+      "summary": "Rebuilt the RAN emulator's downlink on DPDK: 800 Mbps to 10.5 Gbps.",
+      "highlights": []
+    },
+    {
+      "id": "iit-tirupati",
+      "organization": "IIT Tirupati",
+      "role": "B.Tech, Computer Science & Engineering",
+      "place": "Tirupati",
+      "start": "2021",
+      "end": "2025",
+      "summary": "Built DSSV-Agent, a Mini MCP Ecosystem, Harmonize and a Swift interpreter.",
+      "highlights": []
+    }
+  ],
+  "projects": [
+    {
+      "id": "dssv-agent",
+      "name": "DSSV-Agent",
+      "context": "Microsoft AI Agent Hackathon",
+      "summary": "A Java multi-agent system that writes personalised coding assignments, evaluates submissions and gives feedback, with a teacher kept in the loop.",
+      "technologies": [
+        "Java",
+        "Gemini API",
+        "JAX-RS"
+      ],
+      "featured": true,
+      "url": "https://github.com/CS21B043/AI-Agent-Hackathon",
+      "caseStudy": "https://dhananjayan.com/work",
+      "demo": "https://www.linkedin.com/feed/update/urn:li:activity:7335903385604239360/"
+    },
+    {
+      "id": "mini-mcp",
+      "name": "Mini MCP Ecosystem",
+      "context": "Model Context Protocol, from scratch",
+      "summary": "A Python MCP host, client, server and HTTP transport, solving code problems in an iterative loop on a laptop CPU.",
+      "technologies": [
+        "Python",
+        "MCP",
+        "HTTP",
+        "Hugging Face Transformers"
+      ],
+      "featured": true,
+      "url": null,
+      "caseStudy": "https://dhananjayan.com/work",
+      "demo": "https://www.linkedin.com/feed/update/urn:li:activity:7316483308454825985/"
+    },
+    {
+      "id": "dpdk-ran-emulator",
+      "name": "DPDK RAN Emulator",
+      "context": "CEWiT, IIT Madras Research Park · May – Jul 2024",
+      "summary": "Moved a 5G RAN emulator's downlink data path off the kernel network stack and onto DPDK, then removed bottleneck after bottleneck: 800 Mbps to 10.5 Gbps.",
+      "technologies": [
+        "C++",
+        "DPDK",
+        "5G Core"
+      ],
+      "featured": true,
+      "url": "https://dhananjayan.com/work/cewit/report.pdf",
+      "caseStudy": "https://dhananjayan.com/work",
+      "demo": null
+    },
+    {
+      "id": "harmonize",
+      "name": "Harmonize",
+      "context": "Healthier developer communities",
+      "summary": "Toxicity detection, blurring, draft checking and positive rephrasing for developer communities. I trained the model and set up the server and HTTPS.",
+      "technologies": [
+        "RoBERTa",
+        "Chrome Extension",
+        "HTTPS"
+      ],
+      "featured": true,
+      "url": "https://github.com/CS21B043/install_harmonize",
+      "caseStudy": "https://dhananjayan.com/work",
+      "demo": null
+    },
+    {
+      "id": "swift-subset-interpreter",
+      "name": "Swift interpreter",
+      "context": "Lexer → parser → interpreter",
+      "summary": "A team-built interpreter for a subset of Swift, written in Python.",
+      "technologies": [
+        "Python",
+        "Parsing",
+        "Interpreters"
+      ],
+      "featured": true,
+      "url": "https://github.com/CS21B043/PM-INTERPRETER-TEAM9-SWIFT",
+      "caseStudy": "https://dhananjayan.com/work",
+      "demo": null
+    }
+  ],
+  "writing": [
+    {
+      "id": "ai-zero-to-hero-day-1",
+      "title": "AI, zero to hero · Day 1: diffusion LLMs and 'almost surely'",
+      "date": "2025-07-10",
+      "lens": "learning",
+      "summary": "Started reading a diffusion-LLM paper and ended up revisiting the strong and weak laws of large numbers.",
+      "url": "https://pypi.org/project/dhananjayan/",
+      "source": "https://pypi.org/project/dhananjayan/1.0.0/",
+      "body": "TLDR: Started reading a diffusion-LLM paper and some probability theory. \n\nToday, I decided that I was going to take a look at Diffusion-based LLMs. I have long been interested in it,\never since LLaDa came out and how Mercury and Gemini Diffusion claimed to be so much faster than AutoRegressive Counterparts.\n\nWhile I was reading the LLaDa paper, I was confused about several things. Initially, I saw something about Fisher\nConsistency which made me curious. The authors noted that Fisher's Consistency implied the ability to recover the true data distribution\nwith infinite data, a sufficiently large network and optimal training. This struck me hard because a) If there is a mathematical\nfoundation to this, I would NEED to learn it as it can be useful for theoretical proofs etc. b) They mentioned that \nFisher made this claim MORE THAN HUNDRED YEARS AGO(in 1922). \n\nI found the paper, but it was too big so I started reading the wiki page instead for a brief introduction. It mentioned something\nabout the Strong Law of Large Numbers. I remember reading about it in Probability class and being very confused as to what was the \ndifference b/w this and the Weak Law. So, I revisited it.\n\nIt was very weird to me that the Strong Law used \"almost surely\" when it claims w.p(with probability) 1. Surely, if something has a \nprobability of 1, we should call it \"Surely\" and not \"almost surely\", right? Wrong. I quickly realized this was somewhat\nsimilar to the 3*0.33333 = 1, which equally bamboozled me. I vividly remember being so perplexed that I had to call my math teacher\nmultiple times and ask about this.\n\nAnyways, I realized today that what is happening here is something similar. The probability of picking exactly 0.4(or any other real\nnumber for that matter) from a Uniform Distribution over [0,1] is... 0. In other words, the probability of not picking 0.4 is 1.\nHowever, that doesn't mean that 0.4 will not be picked \"surely\". We can only say \"almost surely\", which is exactly what the theorem claims.\n\nIt was at this moment that I had realized the difficulties in extending probability theories to the Continuous case and how this was a direct result\nof the issues caused by that extension. I had failed to even notice that such a distinction should exist.\n\nRegarding the difference b/w weak and strong, notice how one of them is a limit inside a probability and the other one is the other way around.\n\"And that made all the difference\".\n\nThe weak law talks about how the probability of deviation(from Mu) converges to 0. The strong law talks about the deviation itself converging to 0(w.p. 1).\n\nSo if there are a million events, weak law tells the probability of going out of bound continues to decrease, but all of them could be non zero.\nSo, it is entirely possible that all of them(in the infinite case, infinite of them) can be out of bound. The deviation can be more than epsilon. Just the pr of deviation keeps reducing.\n\nIn the strong case, the deviation keeps decreasing and so you can only have finite deviations.\n\nI've also started reading the OG 2015 Paper titled \"Deep Unsupervised Learning using Nonequilibrium Thermodynamics\", which seems to have introduced the diffusion idea/concept\ninto the ML World from Physics. Currently, I am unable to understand much, and that is where I am stopping today. Thanks for reading patiently."
+    },
+    {
+      "id": "o3-geoguessr",
+      "title": "Can a model locate the world?",
+      "date": "2025-04-19",
+      "lens": "engineering",
+      "summary": "An informal exploration of OpenAI o3 on GeoGuessr-style visual location tasks.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7319416368334876673/",
+      "source": "https://www.linkedin.com/feed/update/urn:li:activity:7319416368334876673/"
+    },
+    {
+      "id": "useful-infinite-fraction",
+      "title": "From 1 to a Useful Infinite Fraction",
+      "date": "2021-08-01",
+      "lens": "learning",
+      "summary": "An archived early essay about extending one useful result into an infinite fraction.",
+      "url": "https://sdhanan.blogspot.com/2021/08/from-1-to-useful-infinite-fraction.html",
+      "source": "https://sdhanan.blogspot.com/2021/08/from-1-to-useful-infinite-fraction.html"
+    }
+  ]
+}
